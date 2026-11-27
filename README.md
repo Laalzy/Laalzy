@@ -4,5 +4,6 @@
 
 you can check out my repos that i made for fun:
 
-- **[rblx-leaks](https://github.com)** — my active archive *(that i try to update every day)* of deobfuscated roblox scripts
-- *(archived)* **[SchoolCustomDiff](https://github.com)** — simple mod that changes speed for enemies in *SchoolBoy Runaway*
+- **[rblx-leaks](/Laalzy/rblx-leaks)** — my active archive *(that i try to update every day)* of deobfuscated roblox scripts
+- **[GLegacyModMenu](/Laalzy/GLegacyModMenu)** — decompiled source of a mod menu for *Granny Legacy* (v1.7.1) that i found on gamejolt
+- *(archived)* **[SchoolCustomDiff](/Laalzy/SchoolCustomDiff)** — simple mod that changes speed for enemies in *SchoolBoy Runaway*
