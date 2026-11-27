@@ -5,4 +5,4 @@
 you can check out my repos that i made for fun:
 
 - **[rblx-leaks](https://github.com)** — my active archive *(that i try to update every day)* of deobfuscated roblox scripts
-- **[SchoolCustomDiff](https://github.com)** — simple mod that changes speed for enemies in *SchoolBoy Runaway* *(archived)*
+- *(archived)* **[SchoolCustomDiff](https://github.com)** — simple mod that changes speed for enemies in *SchoolBoy Runaway*
