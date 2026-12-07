@@ -1,6 +1,6 @@
 ### hi, my nickname is laalzy
 
-> i love vibecoding *(a little)* and playing games
+> i love vibecoding *(a little)* and do nothing 
 
 you can check out my repos that i made for fun:
 
